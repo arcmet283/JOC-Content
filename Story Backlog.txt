@@ -325,3 +325,31 @@ Angle: At the Bayou Classic, Florida Classic, Magic City Classic, and Celebratio
 Search hook: "HBCU marching band," "Battle of the Bands 2026," "Bayou Classic Battle of the Bands," "best college marching bands HBCU"
 Audience: 18-34 (band content drives youth engagement), 25-44 (culture and tradition), 35-54 (nostalgia)
 Source: https://www.klfy.com/sports/bayou-classic-in-new-orleans-heres-the-schedule-of-events/ / https://hbcuweeknow.com/upcoming-hbcu-events/hbcuweeknows-event-calendar/59-the-bayou-classic-returns-to-new-orleans-for-a-hbcu-thanksgiving-weekend-southern-vs-grambling
+
+--- Added 2026-12-01 ---
+"The HBCU That Made Michael Strahan: The Texas Southern Story Nobody Tells" (Classic Era — Pre-2000)
+Story: Michael Strahan grew up on a U.S. Army base in Mannheim, West Germany. He moved to Houston at 17 to live with his uncle Art Strahan (former NFL defensive end, Texas Southern alum) and played exactly one season of high school football at Westbury High School — enough to earn a scholarship from Texas Southern University. He set TSU's all-time sack record (41.5 career sacks, 1989–1992), was drafted 40th overall by the Giants in 1993, and became one of the greatest defensive players in NFL history: 141.5 career sacks, 7 Pro Bowls, 22.5 sacks in 2001 (NFL record), NFL Defensive Player of the Year 2001, Super Bowl XLII champion, Pro Football Hall of Fame (2014), Black College Football Hall of Fame (2014). His HBCU origin story is virtually absent from mainstream coverage.
+Why this works for JOC: Strahan's name is one of the most searched in sports and media; the Texas Southern connection is a genuine content gap; the "one year of high school football" hook is immediately dramatic; serves both the classic era 35-54 audience and the 25-44 crossover audience that knows him from GMA and Fox NFL Sunday.
+Sources: https://en.wikipedia.org/wiki/Michael_Strahan / https://tshof.org/inductee/michael-strahan/ / https://www.pro-football-reference.com/players/S/StraMi02.htm
+
+"Air McNair: The HBCU QB Who Went #3 in the Draft and Almost Won Everything" (Classic Era — Pre-2000)
+Story: Steve McNair went to Alcorn State (SWAC) with almost zero major-college recruitment and became the most prolific passer in D1-AA history: 14,496 passing yards, 119 touchdowns, 2,327 rushing yards across his career. He finished 3rd in the 1994 Heisman vote — the highest by any HBCU player ever at that point. Houston Oilers took him 3rd overall in 1995 (highest HBCU pick since 1974, highest HBCU QB ever drafted). NFL career: co-MVP 2003, Super Bowl XXXIV (1 yard short), 3 Pro Bowls, 174 TD passes, 82.8 passer rating. Pro Football Hall of Fame (posthumously, 2009). The HBCU chapter of his story is essentially erased from mainstream McNair coverage.
+Why this works for JOC: "Air McNair" and "Steve McNair" are massive search terms for the 35-54 audience; the Heisman Top 3 + #3 overall pick + "1 yard short" arc is documentary gold; Alcorn State context fills a genuine gap in mainstream sports history content.
+Sources: https://en.wikipedia.org/wiki/Steve_McNair / https://alcornsports.com/news/2014/8/29/FB_0829141335.aspx / https://www.tennesseetitans.com/news/a-look-back-at-the-career-of-steve-mcnair-543596
+
+"He Was a 4-Star UCLA QB. 7 Years Later, He Was Starting for an HBCU." — Parker McQuarrie / JCSU (Transfer Story — Current Era)
+Story: Former four-star UCLA recruit Parker McQuarrie went two seasons without playing a snap at UCLA, transferred to Independence CC (Kansas), backed up at New Haven (FCS), then committed to Division II HBCU Johnson C. Smith (Charlotte) in May 2026 — his sixth college season. Named JCSU's starting QB by coach Maurice Flowers. JCSU attempted back-to-back CIAA championships but missed the D2 playoffs in November. As of Dec. 1, 2026, 10 JCSU players — including 5 All-CIAA selections — have entered the transfer portal following the season. Full arc is now complete.
+Why this works for JOC: Fits the proven "From [Power 5] to [HBCU]" title format; the journey's length (7 years, 4 programs) is unusual; the JCSU transfer exodus news (Dec. 1) adds a bittersweet resolution worth exploring.
+Sources: https://hbcugameday.com/2026/05/11/former-ucla-qb-signs-hbcu-jcsu/ / https://www.thecharlottepost.com/news/2026/08/18/hbcu/parker-mcquarrie-named-jcsu-season-opening-qb/ / https://hbcugameday.com/2026/12/01/jcsu-football-transfers-portal-2026/
+
+"What Happens to an HBCU When It Gets Too Good?" (Standalone Concept — Current Era)
+Angle: JCSU won back-to-back CIAA championships and lost 10 players — including 5 All-CIAA selections — in the portal days after their last game of 2026. The transfer portal paradox: HBCU success creates visibility that attracts Power 4 scouts, turning championship rosters into recruiting showcases for larger programs rather than foundations for sustained dominance. A systemic story about HBCU roster retention in the NIL era.
+Search hook: "HBCU transfer portal," "HBCU NIL problem," "JCSU football transfers," "HBCU roster retention"
+Audience: 25-44 (fans invested in HBCU systemic issues), 35-54 (long-time HBCU observers)
+Sources: https://hbcugameday.com/2026/12/01/jcsu-football-transfers-portal-2026/ / https://hbcugameday.com/2026/05/05/hbcu-champion-hit-by-transfer-portal-exits-after-intense-spring/
+
+"HBCU Sports Media Is Having a Moment — And Most People Don't Know It" (Standalone Concept — Current Era)
+Angle: In 2026, HBCU GO holds broadcast rights for three major HBCU conferences, SWAC TV is reporting explosive growth with plans for an in-house production studio, and BET is returning to live HBCU coverage for the first time in ~20 years with a Stephen A. Smith-produced series. Maps the current state of HBCU sports media and what it means for HBCU athlete visibility.
+Search hook: "HBCU TV," "SWAC TV," "HBCU GO channel," "BET HBCU basketball," "HBCU media rights"
+Audience: 25-44 (media-aware fans), 18-34 (streaming-native fans)
+Sources: https://hbcugameday.com/2026/12/01/swac-tvs-explosive-growth-accelerates-hbcu-media-expansion-plans / https://barrettmedia.com/2026/11/20/straight-shooter-media-hbcu-bet/
